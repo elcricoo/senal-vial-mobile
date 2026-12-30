@@ -1,0 +1,8 @@
+# Plantilla de ejemplo (NO usar contraseñas reales aquí).
+# Copia este archivo como "android/key.properties" localmente y completa tus datos.
+# "android/key.properties" está excluido en .gitignore para proteger tus credenciales.
+
+storePassword=TU_PASSWORD_KEYSTORE
+keyPassword=TU_PASSWORD_KEY
+keyAlias=upload
+storeFile=C:/Users/TU_USUARIO/keystores/upload-keystore.jks
