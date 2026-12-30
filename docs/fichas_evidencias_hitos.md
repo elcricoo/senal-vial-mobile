@@ -17,8 +17,8 @@
 ## FICHA HITO 1 – ESPECIFICACIÓN
 
 - **Nombre del estudiante:** Cristopher López
-- **URL del repositorio:** `[COMPLETAR: https://github.com/TU_USUARIO/senal-vial-mobile]`
-- **Versión/commit evaluado:** `[COMPLETAR: hash del commit de docs/specs]`
+- **URL del repositorio:** `https://github.com/elcricoo/senal-vial-mobile`
+- **Versión/commit evaluado:** `183451d` (`docs: agregar especificaciones SDD y plan de pruebas`)
 - **Problema, usuario y objetivo de la solución:** Los técnicos de una empresa de señaléticas viales gestionaban inspecciones y fotos de forma dispersa. El usuario principal es el técnico de terreno autenticado. Objetivo: app móvil Android en Flutter + Firebase que centralice consulta, creación, identificación por QR, inspecciones con estado controlado, evidencia fotográfica en Storage e historial cronológico.
 - **RF seleccionados y justificación:** RF-28 (autenticación), RF-29 (listado), RF-30 (creación), RF-31/RF-32 (fotografía en Storage), RF-33/RF-43 (escaneo QR), RF-34 (inspección), RF-35 (estado controlado), RF-37 (observaciones/recomendaciones), RF-41/RF-42 (generación/descarga/impresión QR), RF-44 (ficha) y RF-45 (historial). Justificación: corresponden al alcance MVP obligatorio de la guía.
 - **Historias de usuario y criterios de aceptación incluidos:** HU-01 a HU-07 en formato Como/Quiero/Para con criterios Given/When/Then en `specs/02-user-stories.md`.
@@ -33,7 +33,7 @@
 
 ## FICHA HITO 2 – FIREBASE Y AUTENTICACIÓN
 
-- **URL del repositorio y commit:** `[COMPLETAR: URL + hash commit auth/servicios]`
+- **URL del repositorio y commit:** `https://github.com/elcricoo/senal-vial-mobile` — commit `cc94c83` (`feat: implementar servicios Firebase y autenticacion`)
 - **Proyecto Firebase configurado (sí/no):** Sí — `senal-vial-mobile` (`applicationId`: `com.senalvial.senal_vial`).
 - **Proveedor de autenticación utilizado:** Firebase Authentication — Correo electrónico / Contraseña.
 - **Prueba de login exitoso (evidencia):** `[COMPLETAR: captura de HomeScreen mostrando banda "Técnico activo" + captura Firebase Auth Console]`
@@ -47,7 +47,7 @@
 
 ## FICHA HITO 3 – QR, CÁMARA E INSPECCIÓN
 
-- **URL del repositorio y commit:** `[COMPLETAR: URL + hash commit QR/cámara/inspecciones]`
+- **URL del repositorio y commit:** `https://github.com/elcricoo/senal-vial-mobile` — commit `b534ddd` (`feat: implementar senaleticas, QR, camara e inspecciones`)
 - **Dispositivo/emulador utilizado:** `[COMPLETAR: marca/modelo de tu teléfono Android y versión, o emulador con cámara]`
 - **QR válido probado y resultado:** `[COMPLETAR: ID probado, p. ej. SIG-0001 → abrió ficha correcta sin lecturas duplicadas]`
 - **QR inválido/no registrado probado y resultado:** `[COMPLETAR: texto QR desconocido probado → mensaje "Código QR ... no registrado en el sistema." y reanudación del escáner]`
@@ -62,7 +62,7 @@
 
 ## FICHA HITO 4 – PRUEBAS Y MATERIAL PLAY
 
-- **URL del repositorio y commit:** `[COMPLETAR: URL + hash commit pruebas/assets]`
+- **URL del repositorio y commit:** `https://github.com/elcricoo/senal-vial-mobile` — commit `cd6efb5` (`build: configurar firma Android, pruebas y material Play Store`)
 - **Casos de prueba ejecutados / aprobados:** `[COMPLETAR: p. ej. 13 / 13 (TC-01 a TC-12 + TC-04a/TC-04b) + 4/4 pruebas unitarias en test/widget_test.dart]`
 - **Pruebas de permisos, errores y conectividad:** TC-07 (permiso de cámara denegado con opción de reintento o Ajustes) y TC-11 (fallo de red sin éxito falso). `[COMPLETAR: captura/resultado]`
 - **Historial por señalética demostrado:** `HistorialInspeccionesWidget` ordena inspecciones de más reciente a más antigua con fecha, técnico, estado, observación y foto. `[COMPLETAR: captura]`
@@ -77,8 +77,8 @@
 
 ## FICHA HITO 5 – RELEASE Y DEFENSA
 
-- **URL del repositorio:** `[COMPLETAR: https://github.com/TU_USUARIO/senal-vial-mobile]`
-- **Tag y GitHub Release:** `v1.0.0` — `[COMPLETAR: URL del Release]`
+- **URL del repositorio:** `https://github.com/elcricoo/senal-vial-mobile`
+- **Tag y GitHub Release:** `v1.0.0` — `https://github.com/elcricoo/senal-vial-mobile/releases/tag/v1.0.0` *(publicar tras Paso 6)*
 - **URL directa del APK en Release:** `[COMPLETAR: URL directa a app-release.apk en GitHub Release]`
 - **Ruta/nombre del AAB firmado entregado:** `build/app/outputs/bundle/release/app-release.aab` `[COMPLETAR: confirmar carga en Moodle]`
 - **Comando de compilación APK y resultado:** `flutter build apk --release` → `[COMPLETAR: Exit 0, tamaño en MB, instalado y probado en Android]`

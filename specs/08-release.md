@@ -4,8 +4,8 @@
 - **Aplicación:** Señal Vial (`com.senalvial.senal_vial`)
 - **Versión:** `1.0.0+1` (`pubspec.yaml`)
 - **Tag Git:** `v1.0.0` `[COMPLETAR: crear y subir tag]`
-- **Repositorio GitHub:** `[COMPLETAR: https://github.com/TU_USUARIO/senal-vial-mobile]`
-- **GitHub Release:** `[COMPLETAR: https://github.com/TU_USUARIO/senal-vial-mobile/releases/tag/v1.0.0]`
+- **Repositorio GitHub:** https://github.com/elcricoo/senal-vial-mobile
+- **GitHub Release:** https://github.com/elcricoo/senal-vial-mobile/releases/tag/v1.0.0 *(publicar tras compilar APK)*
 - **Enlace directo APK en Release:** `[COMPLETAR: URL asset app-release.apk]`
 
 ## 2. Resumen de cambios (v1.0.0)

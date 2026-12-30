@@ -4,7 +4,7 @@
 | :--- | :--- | :--- | :--- |
 | **Hito 1** | Definir contexto, requerimientos RF/RNF e historias de usuario | Hecho | `specs/00-context.md`, `specs/01-requirements.md`, `specs/02-user-stories.md` |
 | **Hito 1** | Documentar arquitectura, modelo de datos, UI, pruebas y trazabilidad | Hecho | `specs/03-architecture.md` a `specs/07-traceability.md` |
-| **Hito 1** | Crear repositorio GitHub y realizar commits iniciales ordenados | Pendiente (manual) | `[COMPLETAR URL repo + hashes]` |
+| **Hito 1** | Crear repositorio GitHub y realizar commits iniciales ordenados | Hecho | `https://github.com/elcricoo/senal-vial-mobile` (`3469e7f` → `cd6efb5`) |
 | **Hito 2** | Implementar Firebase Auth y rutas protegidas (`AuthGate`) | Hecho | `lib/app/routes.dart`, `lib/data/services/auth_service.dart`, `lib/features/auth/login_screen.dart` |
 | **Hito 2** | Configurar/revisar reglas de seguridad en Firebase Console y capturar | Pendiente (manual) | `docs/firebase_rules_referencia.md` + captura consola |
 | **Hito 2** | Evidenciar login exitoso, clave inválida y acceso sin sesión | Pendiente (manual) | Capturas reales |
