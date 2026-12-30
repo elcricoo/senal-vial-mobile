@@ -63,7 +63,7 @@
 ## FICHA HITO 4 – PRUEBAS Y MATERIAL PLAY
 
 - **URL del repositorio y commit:** `https://github.com/elcricoo/senal-vial-mobile` — commit `cd6efb5` (`build: configurar firma Android, pruebas y material Play Store`)
-- **Casos de prueba ejecutados / aprobados:** `[COMPLETAR: p. ej. 13 / 13 (TC-01 a TC-12 + TC-04a/TC-04b) + 4/4 pruebas unitarias en test/widget_test.dart]`
+- **Casos de prueba ejecutados / aprobados:** `[COMPLETAR: p. ej. 13 / 13 manuales (TC-01 a TC-12 con TC-04a/TC-04b)]` + **4 / 4 pruebas unitarias aprobadas** (`flutter test`, Exit 0) y `flutter analyze` con **0 errores y 0 warnings**.
 - **Pruebas de permisos, errores y conectividad:** TC-07 (permiso de cámara denegado con opción de reintento o Ajustes) y TC-11 (fallo de red sin éxito falso). `[COMPLETAR: captura/resultado]`
 - **Historial por señalética demostrado:** `HistorialInspeccionesWidget` ordena inspecciones de más reciente a más antigua con fecha, técnico, estado, observación y foto. `[COMPLETAR: captura]`
 - **Icono 512×512 (archivo/ruta):** `assets/store_listing/icon_512.png` (512 × 512 px, PNG 32 bits)
@@ -81,9 +81,9 @@
 - **Tag y GitHub Release:** `v1.0.0` — `https://github.com/elcricoo/senal-vial-mobile/releases/tag/v1.0.0` *(publicar tras Paso 6)*
 - **URL directa del APK en Release:** `[COMPLETAR: URL directa a app-release.apk en GitHub Release]`
 - **Ruta/nombre del AAB firmado entregado:** `build/app/outputs/bundle/release/app-release.aab` `[COMPLETAR: confirmar carga en Moodle]`
-- **Comando de compilación APK y resultado:** `flutter build apk --release` → `[COMPLETAR: Exit 0, tamaño en MB, instalado y probado en Android]`
-- **Comando de compilación AAB y resultado:** `flutter build appbundle --release` → `[COMPLETAR: Exit 0, tamaño en MB]`
-- **Verificación de firma (evidencia sin revelar secretos):** `keytool -printcert -jarfile build\app\outputs\bundle\release\app-release.aab` `[COMPLETAR: captura/resumen público del certificado sin contraseñas]`
+- **Comando de compilación APK y resultado:** `flutter build apk --release --android-skip-build-dependency-validation` → **Exit 0, 71,6 MB (`75.026.105 bytes`)**, firmado con keystore propio (`30-12-2026`). `[COMPLETAR: confirmar prueba instalado en Android]`
+- **Comando de compilación AAB y resultado:** `flutter build appbundle --release --android-skip-build-dependency-validation` → **Exit 0, 65,6 MB (`68.773.792 bytes`)** (`30-12-2026`).
+- **Verificación de firma (evidencia sin revelar secretos):** `keytool -printcert -jarfile build\app\outputs\bundle\release\app-release.aab` → Firmante: `CN=Cristopher Lopez, L=Antofagasta`, `SHA256withRSA` (2048-bit RSA), válido hasta `17-05-2054`, `SHA256: DB:14:11:5B:B0:9A:7D:83:EB:B6:DE:2E:9B:3C:74:CA:D1:F8:B2:2A:DE:D6:0E:F3:F6:84:9C:F4:92:44:09:94`.
 - **README y guía de ejecución actualizados (sí/no):** Sí — `README.md` y `specs/08-release.md` *(agregar enlace del Release una vez publicado)*.
 - **Demostración funcional realizada (sí/no):** `[COMPLETAR: Sí/No]` — Video `Lopez_Cristopher_SenalVial_Demo.mp4`.
 - **Preguntas técnicas / observaciones de defensa:** *(Completar durante la defensa)*

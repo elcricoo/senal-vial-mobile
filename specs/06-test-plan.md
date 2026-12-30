@@ -7,7 +7,8 @@ Casos verificados por código en `test/widget_test.dart`:
 3. `EstadoConservacion normaliza etiquetas válidas`
 4. `Validador de ID acepta formato SIG-0001 y rechaza inválidos`
 
-> `[COMPLETAR: Ejecutar "flutter analyze" y "flutter test" en un PC con Flutter instalado (ej. equipo laboratorio) y pegar aquí el resultado real.]`
+- **Resultado real `flutter test` (30-12-2026):** **4 / 4 pruebas aprobadas** (`All tests passed!`, Exit 0).
+- **Resultado real `flutter analyze` (30-12-2026):** **0 errores, 0 warnings** (solo avisos `info` por deprecación futura de `package:flutter/material.dart` en Flutter 3.47+; no afecta compilación ni ejecución).
 
 ## 2. Matriz de pruebas funcionales mínima (TC-01 a TC-12)
 

@@ -16,6 +16,19 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
+    if (project.name != "app") {
+        afterEvaluate {
+            extensions.findByName("android")?.let { ext ->
+                try {
+                    val method = ext.javaClass.getMethod("setNdkVersion", String::class.java)
+                    method.invoke(ext, "30.0.16248370")
+                } catch (_: Exception) {
+                }
+            }
+        }
+    }
+}
+subprojects {
     project.evaluationDependsOn(":app")
 }
 
